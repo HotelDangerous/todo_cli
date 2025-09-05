@@ -10,7 +10,7 @@ A simple command-line todo list application written in Rust. You can **add, chec
 - Simple, intuitive commands
 
 ## Installation
-1. Have [Rust](https://www.rust-lang.org/tools/install) is installed.
+1. Have [Rust](https://www.rust-lang.org/tools/install) installed.
 2. Clone this repository.
 3. Build the project.
 4. (Optional) install it globally so you can access it anywhere
