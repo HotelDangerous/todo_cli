@@ -1,0 +1,1 @@
+{"tasks":[{"description":"Give list items the ability to have sublists","done":false},{"description":"Add option 'focus' to do sublist operations","done":false},{"description":"Figure out new type of task and todo_list","done":false},{"description":"Highlight task in yellow (gold) when focused on it using crossterm","done":false}]}
